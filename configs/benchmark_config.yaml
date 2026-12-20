@@ -4,6 +4,18 @@ dataset:
   intuitive_output_path: "data/intuitive_baseline.jsonl"
   derivation_output_path: "data/derivation_enforced.jsonl"
 
+training:
+  base_model: "google/gemma-2-2b-it"
+  output_dir: "checkpoints/derivation-lora"
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  batch_size: 4
+  grad_accum_steps: 4
+  learning_rate: 2.0e-4
+  num_epochs: 3
+  max_seq_length: 512
+
 evaluation:
   model_name: "google/gemma-2-2b-it"
   max_samples: 30
