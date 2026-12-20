@@ -1,0 +1,11 @@
+dataset:
+  seed: 42
+  samples_per_domain: 200
+  intuitive_output_path: "data/intuitive_baseline.jsonl"
+  derivation_output_path: "data/derivation_enforced.jsonl"
+
+evaluation:
+  model_name: "google/gemma-2-2b-it"
+  max_samples: 30
+  max_new_tokens: 320
+  relative_tolerance: 0.02
